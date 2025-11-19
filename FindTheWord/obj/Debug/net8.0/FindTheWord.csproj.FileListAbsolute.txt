@@ -1,0 +1,14 @@
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\bin\Debug\net8.0\FindTheWord.exe
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\bin\Debug\net8.0\FindTheWord.deps.json
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\bin\Debug\net8.0\FindTheWord.runtimeconfig.json
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\bin\Debug\net8.0\FindTheWord.dll
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\bin\Debug\net8.0\FindTheWord.pdb
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.AssemblyInfoInputs.cache
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.AssemblyInfo.cs
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.csproj.CoreCompileInputs.cache
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.dll
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\refint\FindTheWord.dll
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.pdb
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\FindTheWord.genruntimeconfig.cache
+C:\Users\lolboxik\source\repos\FindTheWord\FindTheWord\obj\Debug\net8.0\ref\FindTheWord.dll
